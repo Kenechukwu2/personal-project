@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Profile - Kenechukwu Nwobu</title>
+</head>
+
+<body>
+  <header>
+    <h1>My Personal Profile Website</h1>
+    <p>HTML-only personal profile page for Turing Tech LLC Training Program.</p>
+    <hr />
+  </header>
+
+  <!-- SIDEBAR NAVIGATION -->
+  <nav aria-label="Sidebar navigation">
+    <h2>Kenechukwu Nwobu</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <hr />
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- Section 1 — Home -->
+    <section id="home">
+      <h1>Welcome to My Profile</h1>
+
+      <img src="passport.jpg" alt="Passport photo of Kenechukwu Nwobu" width="180" height="180"/>
+
+      <p>
+        Hi, my name is <strong>Kenechukwu Nwobu</strong>. I am a graduate Electronic Engineer and a
+        Computer Science student, interested in power systems, technical support, and cybersecurity.
+      </p>
+
+      <p>
+        Use the sidebar links to jump to each section of this page.
+      </p>
+      <hr />
+    </section>
+
+    <!-- Section 2 — About -->
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        I am a disciplined and curious learner with hands-on experience in field operations and technical reporting.
+        I have supported live telecom power sites and substation operations, and I enjoy working in environments
+        where safety, accuracy, and fast problem-solving matter.
+      </p>
+
+      <p>
+        I am also building my skills in cybersecurity and cloud operations. I like learning new tools, documenting
+        processes clearly, and helping users or teams resolve issues quickly. I believe <em>consistency beats talent</em>
+        when it comes to growth.
+      </p>
+
+      <h3>3 Quick Facts</h3>
+      <ul>
+        <li>I have worked across telecom power operations, customer support, and security awareness.</li>
+        <li>I enjoy automation (Python + Excel) to save time and reduce errors.</li>
+        <li>I am interested in blockchain technology and digital-finance security.</li>
+      </ul>
+
+      <hr />
+    </section>
+
+    <!-- Section 3 — Education -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <p>Below is my academic history in a structured table.</p>
+
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>School Name</th>
+            <th>Year</th>
+            <th>Qualification / Level</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>University of Nigeria, Nsukka (UNN)</td>
+            <td>2024</td>
+            <td>B.Eng. in Electronic Engineering</td>
+          </tr>
+          <tr>
+            <td>University of the People (UoPeople)</td>
+            <td>2026</td>
+            <td>B.Sc. in Computer Science</td>
+          </tr>
+          <tr>
+            <td>Coursera / ISC2 / Professional Training</td>
+            <td>2024–2025</td>
+            <td>Cybersecurity & Professional Certificates</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <hr />
+    </section>
+
+    <!-- Section 4 — Hobbies -->
+    <section id="hobbies">
+      <h2>Hobbies</h2>
+
+      <p>Outside school and work, these are some things I enjoy:</p>
+
+      <ul>
+        <li>Learning new tech skills (web development, security tools, automation)</li>
+        <li>Building small projects and practising problem-solving</li>
+        <li>Reading about cybersecurity, cloud, and emerging tech</li>
+        <li>Football and fitness</li>
+        <li>Writing notes and creating study summaries</li>
+      </ul>
+
+      <hr />
+    </section>
+
+    <!-- Section 5 — Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>If you would like to reach me, use the form below.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="fullName">Full Name:</label><br />
+          <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+        </p>
+
+        <p>
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" placeholder="you@email.com" required />
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            cols="40"
+            placeholder="Write your message here..."
+            required
+          ></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Send Message</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr />
+    <p>&copy; 2026 Kenechukwu Nwobu</p>
+  </footer>
+</body>
+</html>
